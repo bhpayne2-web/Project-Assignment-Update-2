@@ -1,0 +1,252 @@
+/* BASE */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f6f3ef;
+  color: #2f2f2f;
+  font-size: 17px;
+  line-height: 1.5;
+
+  /* keeps layout from feeling too stretched */
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* HEADER (CENTERED BRAND) */
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 40px;
+  background: white;
+  position: relative;
+}
+
+header h1 {
+  font-size: 30px;
+  margin: 0;
+  text-align: center;
+}
+
+.logo {
+  position: absolute;
+  left: 40px;
+  background: #e6e1da;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+header input {
+  position: absolute;
+  right: 40px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 14px 0;
+  background: white;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #c49a6c;
+}
+
+/* SECTIONS (FIXED WHITE SPACE) */
+section {
+  padding: 50px 10%;
+}
+
+/* HERO (LESS EMPTY SPACE) */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 50px 10%;
+  background: white;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.about {
+  max-width: 500px;
+}
+
+.about p {
+  font-size: 18px;
+  color: #555;
+}
+
+/* HERO IMAGE */
+.hero-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FEATURED */
+.featured {
+  background: #f6f3ef;
+}
+
+.featured h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* CARDS (TIGHTER GRID) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #2f2f2f;
+  transition: 0.25s;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* BOTTOM */
+.bottom {
+  display: flex;
+  gap: 40px;
+  background: white;
+  padding: 50px 10%;
+}
+
+.navigate {
+  width: 50%;
+}
+
+.navigate h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.navigate p {
+  font-size: 16px;
+  color: #555;
+  margin: 6px 0;
+}
+
+/* VIDEO */
+.video-box {
+  width: 50%;
+  height: 250px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+}
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-text {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+  color: #777;
+  background: white;
+  margin-top: 20px;
+}
+.card.big img {
+  height: 280px; /* BIGGER vertical look */
+}
+
+/* VERTICAL ITINERARY LIST */
+.itinerary-item {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background: white;
+  margin: 20px 40px;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+/* IMAGE */
+.itinerary-item img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* TEXT */
+.itinerary-text h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.itinerary-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* MOBILE FIX (important) */
+@media (max-width: 768px) {
+  .itinerary-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .itinerary-item img {
+    width: 100%;
+    height: auto;
+  }
+}
